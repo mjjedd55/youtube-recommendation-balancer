@@ -1,0 +1,22 @@
+browser 158.0.8127.18 MV3 worker started
+initial cards: 20 exceptions: []
+F ┬╖ native links, 20 cold-start cards, popup, dashboard OK
+Feed toggle, mode sync, balance, surprise, refresh OK
+I ┬╖ replacement, SPA, related + subscriptions 241
+action 10
+action 9
+action 0
+action 1
+action 2
+action 8
+action 7
+action 5
+action 6
+action 4
+action 3
+11 feedback actions OK
+K ┬╖ focused on Fortnite, English / Arabic: 21
+Offline source fixtures, profile actions, restore, scoring / limit and discovery controls OK
+7 modes, sliders, pin, focus, aliases, presets, import / export, RTL, theme, privacy OK
+J ┬╖ disable, navigation while disabled, re-enable OK
+Clear local data, restore native feed, zero page exceptions OK

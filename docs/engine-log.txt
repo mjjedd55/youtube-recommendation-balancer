@@ -1,0 +1,27 @@
+A {"before":{"n":100,"topics":{"Fortnite":70,"Documentaries":2,"Minecraft":1,"Resident Evil":1,"Game development":1,"Video games":1,"Valorant":1,"GTA":1,"Robotics":1,"Electronics":1,"Inventions":1,"Architecture":1,"Programming":1,"Artificial intelligence":1,"Computers":1,"Devices":1,"Space":1,"Physics":1,"Mathematics":1,"Science":1,"History":1,"Philosophy":1,"Psychology":1,"Books":1,"Mysteries":1,"Internet culture":1,"Cinema":1,"Anime":1,"Music":1,"Creative projects":1},"entropy":0.35120538603837037,"channel":0.01,"creators":100,"repeat":0.7},"after":{"n":20,"topics":{"Fortnite":2,"Science":1,"Devices":1,"Inventions":1,"Anime":1,"Mysteries":1,"Programming":1,"Philosophy":1,"Creative projects":1,"Resident Evil":1,"Physics":1,"Space":1,"Computers":1,"Electronics":1,"Documentaries":1,"Cinema":1,"History":1,"Internet culture":1,"GTA":1},"entropy":0.976862178684024,"channel":0.05,"creators":20,"repeat":0.050000000000000044},"novelty":null,"jaccard":null,"unique":20,"discovery":1,"repeated":0,"similarity":0.28569921003211635,"model":true,"pool":100,"ms":14.309600000000003,"at":1796860800000} []
+D [novelty,Jaccard] [[1,0],[1,0],[1,0],[1,0],[1,0]]
+E 43 / 43
+distinct mode sequences 7
+timings ms [104.32469999999995,9.75279999999998,10.293999999999983,9.662399999999991,17.112000000000023,12.427500000000009,10.090299999999957,19.928800000000024] node peak RSS KiB 115804 heap used 29371736
+Γ£ö A ┬╖ 70 Fortnite cards in 100 (16.7106ms)
+Γ£ö B ┬╖ single curiosity cannot overwrite established topics (0.7537ms)
+Γ£ö C ┬╖ duplicate titles across channels (12.671ms)
+Γ£ö D ┬╖ five smart refreshes (129.2172ms)
+Γ£ö E ┬╖ bilingual, mixed and semantic classification (7.9814ms)
+Γ£ö F ┬╖ cold start, no fabricated candidates (8.912ms)
+Γ£ö G ┬╖ scarce candidates relax soft caps, hard blocks stay (0.8207ms)
+Γ£ö H ┬╖ failed model load and alias rules (0.5397ms)
+Γ£ö K ┬╖ explicit focus supersedes category cap (11.4937ms)
+Γ£ö profile, mute, watched, expiry and settings normalization (1.8086ms)
+Γ£ö modes and weighted personalization (73.2371ms)
+Γ£ö reserve candidates on a small first visit (3.5321ms)
+Γ£ö separate cooldowns and deliberate negatives (6.3062ms)
+Γ£ö bounded performance sample (194.3026ms)
+Γä╣ tests 14
+Γä╣ suites 0
+Γä╣ pass 14
+Γä╣ fail 0
+Γä╣ cancelled 0
+Γä╣ skipped 0
+Γä╣ todo 0
+Γä╣ duration_ms 583.018

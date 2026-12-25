@@ -1,31 +1,24 @@
 {
-  "name": "youtube-recommendation-balancer",
-  "version": "1.0.0",
+  "name": "nawwe",
   "private": true,
-  "description": "Personal YouTube Recommendation Balancer — Chrome Extension (Manifest V3)",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "typecheck": "tsc --noEmit",
-    "build:app": "vite build",
-    "build:content": "vite build --config vite.content.config.ts",
-    "build:assets": "node scripts/copy-assets.mjs",
-    "build": "npm run typecheck && npm run build:app && npm run build:content && npm run build:assets",
-    "test": "vitest run",
-    "test:watch": "vitest"
+    "dev": "vite build --watch",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "browser": "python tests/browser.py",
+    "package": "python scripts/package.py"
   },
   "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
   },
   "devDependencies": {
-    "@types/chrome": "^0.0.287",
-    "@types/react": "^18.3.18",
-    "@types/react-dom": "^18.3.5",
-    "@vitejs/plugin-react": "^4.3.4",
-    "happy-dom": "^15.11.7",
-    "typescript": "^5.7.3",
-    "vite": "^6.0.11",
-    "vitest": "^2.1.8"
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.6.3",
+    "vite": "7.3.8",
+    "esbuild": "0.28.2"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Nawwe — Rediscover YouTube",
+  "version": "2.0.0",
+  "description": "Balance topics, rediscover interests and explore creators on YouTube Home and Watch Sidebar. Arabic and English, ranked locally.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-rec-balancer@local.dev",
+      "strict_min_version": "121.0"
+    }
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "optional_host_permissions": ["https://www.googleapis.com/*"],
+  "background": { "scripts": ["background.js"], "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "Nawwe" },
+  "options_ui": { "page": "dashboard.html", "open_in_tab": true },
+  "icons": { "16": "16.png", "32": "32.png", "48": "48.png", "128": "128.png" }
+}

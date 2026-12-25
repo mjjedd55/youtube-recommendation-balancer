@@ -1,0 +1,38 @@
+Gaming|Fortnite|فورتنايت|fortnite,فورت نايت,فورتنايت,فورت نيت,فورتنيت,فورت,fort night,fortnite battle royale|tilted towers storm circle victory royale vbucks battle bus building edits skins سيزون سكنات الشابتر باتل رويال تحديات الطور متاجر فيبوكس
+Gaming|Minecraft|ماينكرافت|minecraft,ماين كرافت,ماينكرافت,ماينكرفت,ماين كرفت,مين كرافت,ماين كرافت سيرفايفل|redstone creeper enderman villager nether bedrock hardcore diamond blocks villagers ريدستون كريبر الدايموند بلوكات سيرفايفل هاردكور
+Gaming|Resident Evil|ريزدنت إيفل|resident evil,ريزدنت ايفل,ريزيدنت ايفل,ريزدنت ايفيل,ريزي,biohazard|capcom raccoon village leon kennedy survival horror ليون رعب كابكوم
+Gaming|Game development|تطوير الألعاب|game development,gamedev,unity,unreal engine,godot,تطوير الالعاب,صنعت لعبه,برمجه لعبه,محرك العاب|shaders sprites platformer designing devlog procedural gameplay indie developer مطور محرك جودوت يونتي مبرمج لعبتي
+Gaming|Gaming documentaries|وثائقيات الألعاب|gaming documentary,history of games,وثائقي العاب,تاريخ الالعاب,game documentary,story of gaming|console industry retrospective studios nintendo arcade صناعه نينتندو بلايستيشن كواليس
+Gaming|Video games|ألعاب الفيديو|gaming,gameplay,قيم بلاي,العاب,تختيم,steam,بلايستيشن,xbox|playthrough walkthrough speedrun controller consoles gaming games لاعبين قيم مراحل لعبه العاب
+Gaming|Valorant|فالورانت|valorant,فالورانت,فلورنت|radiant riot clutch agents رانك ايجنت
+Gaming|GTA|قراند|gta,grand theft auto,قراند,جراند ثفت|rockstar los santos missions رول بلاي روكستار
+Engineering|Robotics|الروبوتات|robot,robots,robotics,روبوت,روبوتات,اليه ذاتيه|servo mecanum autonomous actuator actuator gripper humanoid ftc motors arm walking الالي ذراع محركات استشعار حساس اليه
+Engineering|Electronics|الإلكترونيات|arduino,raspberry pi,رازبري باي,راسبيري باي,رازبيري باي,اردوينو,الكترونيات,electronics,pcb,esp32|microcontroller circuits transistor soldering sensor voltage resistors breadboard circuit كهرباء اسلاك حساس لحام دوائر ترانزستور كهربائيه
+Engineering|Inventions|اختراعات|invention,inventor,inventions,engineering,هندسه,اختراع,اختراعات,engineer|prototype gears turbine mechanism homemade mechanical build machine contraption designed built hydraulics محرك صممت صنعت اله ابتكار ميكانيكا توربين تروس
+Engineering|Architecture|العمارة|architecture,skyscraper,هندسه معماريه,ناطحات السحاب,عماره|bridge structures buildings urban cities design architect بناء مدن تصميم مباني جسور
+Technology|Programming|البرمجة|programming,coding,python,برمجه,بايثون,javascript,typescript,مبرمج|software code algorithms developer web rust linux compiler debugging app database اكواد تطبيق خوارزميات لغه مبرمج تطوير
+Technology|Artificial intelligence|الذكاء الاصطناعي|ai,artificial intelligence,machine learning,deep learning,chatgpt,ذكاء اصطناعي,الذكاء الاصطناعي,تعلم الاله|neural networks transformer inference llm gpt models training dataset prompt نماذج تدريب شبكات عصبيه تعلم بيانات
+Technology|Computers|الحاسب|gpu,rtx,cpu,pc,كمبيوتر,تجميعه,حاسب,graphics card,كرت شاشه|processor nvidia laptop monitor benchmark ram motherboard hardware لابتوب معالج كرت نفيديا شاشه مقارنه
+Technology|Devices|التقنية|tech,technology,iphone,android,smartphone,ايفون,اندرويد,تقنيه,جوال|apple samsung review phone camera gadgets unboxing هواتف ابل سامسونج اجهزه مراجعه كاميرا
+Science|Space|الفضاء|space,galaxy,nasa,astronomy,black hole,universe,الفضاء,فضاء,الكون,ثقب اسود,ناسا,الفلك|moon solar stars planets mars telescope cosmology orbit galaxies rockets lightyears القمر نجوم المريخ الشمس كواكب مجره صاروخ مدار
+Science|Physics|الفيزياء|physics,quantum,فيزياء,الفيزياء,ميكانيكا الكم|relativity gravity energy waves particles magnetism motion einstein speed forces علوم جاذبيه طاقه حركه مغناطيس موجات نسبيه اينشتاين
+Science|Mathematics|الرياضيات|math,mathematics,رياضيات,الرياضيات,calculus|algebra geometry proof numbers integral equations probability اعداد جبر تفاضل تكامل معادلات ارقام
+Science|Science|علوم|science,علوم,العلم,تجربه علميه,scientist,chemistry,كيمياء,biology,احياء|experiment laboratory research human brain molecular chemical scientific discovery experiments تجارب بحث علمي علماء مختبر تفاعل
+Humanities|History|التاريخ|history,historical,ancient,تاريخ,التاريخ,تاريخيه,حضاره,حضارات,اثار,archaeology|empire medieval archaeology roman civilization battle ottoman kingdoms ruins historical past امبراطوريه مملكه العصور معركه قديمه الرومان تاريخي
+Humanities|Philosophy|الفلسفة|philosophy,philosopher,فلسفه,الفلسفه,فيلسوف|meaning existence stoicism ethics plato wisdom thoughts فكر وجود معني افلاطون الحكمه منطق
+Humanities|Psychology|علم النفس|psychology,psychological,علم النفس,نفسيه,سيكولوجيه|mind behavior loneliness memories habits emotions nostalgia motivation memory feelings عادات الانسان ذاكره ذكريات عزله مشاعر حنين سلوك
+Humanities|Books|الكتب|books,book review,كتب,كتاب,روايه,قراءه,literature|reading literature novel library author writing قراءه قارئ ادب مؤلف قصه كاتب
+Stories|Documentaries|وثائقيات|documentary,documentaries,وثائقي,وثائقيات,وثايقي|explained story investigation behind extraordinary hidden inside untold اسرار حكايه قصه العالم حقائق اكتشاف خفايا تحقيق
+Stories|Mysteries|ألغاز|mystery,mysteries,unsolved,لغز,الغاز,غموض,غامضه|disappeared strange mysterious missing unexplained bizarre secret lost theories اختفاء غريب غامض مفقود مجهول سر
+Stories|Internet culture|ثقافة الإنترنت|meme,memes,internet culture,iceberg,ميمز,ثقافه الانترنت,الانترنت,viral|internet trend online lost media forums youtube archive forgotten websites شبكه ترند منسيه انترنت مواقع يوتيوب ارشيف
+Arts|Cinema|السينما|cinema,film,movie,movies,films,سينما,فيلم,فلم,افلام,السينما|director cinematography ending screenplay actors storytelling hollywood trailer ممثل اخراج نهايه مخرج تصوير تحليل مشهد
+Arts|Anime|أنمي|anime,manga,انمي,مانجا,انيمي|episode animation chapter shonen season حلقه فصل موسم شخصيات
+Arts|Music|الموسيقى|music,guitar,piano,song,اغنيه,موسيقي,عزف,قيتار,بيانو|melody composer concert soundtrack album songs instrumental cover chords اغاني لحن الحان ملحن اوتار معزوفه
+Arts|Creative projects|مشاريع إبداعية|art,drawing,painting,رسم,فن,تصميم,blender,animation,photography|illustration creative design sketch sculpture brush camera editing artist colors لوحه الوان تصوير ابداع فنان نحت
+World|Travel|السفر|travel,traveling,trip,سفر,سافرت,رحله,سياحه,جوله|backpacking airport visit tour city country exploring adventures vlog مطار دوله مدينه فلوق زرت مغامره
+World|Nature|الطبيعة|nature,wildlife,animals,الطبيعه,حيوانات,حياه بريه,طبيعه|forest ocean animal sea mountains landscape planet birds deep jungle species غابات حيوان بحر محيط جبال طيور كائنات اعماق
+World|Geography|الجغرافيا|geography,maps,جغرافيا,خرائط,خريطه|borders countries population nations islands cities continent دول حدود سكان مدن قارات جزر
+Making|Unusual hobbies|هوايات نادرة|hobby,hobbies,هوايه,هوايات,miniature,origami,restoration,ترميم,woodworking,نجاره|collecting craft handmade miniature restoring wood carving model tiny repairs rare miniature جمع صناعه يدويه مصغر خشب اصلاح نادره حرف
+Making|Cooking|الطبخ|cooking,recipe,food,طبخ,وصفه,اكل,مطبخ|chef baking bread kitchen meals restaurant dishes cake شيف مطعم خبز كيك وجبات
+Sport|Football|كرة القدم|football,soccer,كره القدم,مباراه,الدوري|goals highlights match club league teams دوري هدف اهداف فريق نادي ملخص
+Sport|Motorsport|السيارات|f1,formula 1,cars,car,سيارات,سياره,فورمولا|race engine racing drift motorsport drive track turbo سباق تفحيط حلبه محرك سرعه
