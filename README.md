@@ -1,70 +1,63 @@
-# Nawwe — Rediscover YouTube · 2.0 (Chrome & Firefox MV3)
+# Nawwe — YouTube Recommendation Balancer (v2.0)
 
-## أبرز المزايا المدمجة
-- **تصنيف محلي ثنائي اللغة (عربي/إنجليزي)** بنموذج LSA مدمج + Web Worker وIndexedDB بدون أي خادم خارجي.
-- **موازنة الصفحة الرئيسية + المقترحات الجانبية (`/watch`)** بـ 7 أوضاع، وحدود صارمة لتكرار المواضيع والقنوات، وحماية متقدمة ضد الإعلانات والمحتوى المموّل.
-- **مجموعة المقاطع المحفوظة محليًا (Saved Videos)**، و**شارة تفاصيل التقييم (Debug Mode)**، و**حارس الحصة اليومية + التخزين المؤقت (30 دقيقة)** لـ YouTube Data API v3.
-- **دعم Chrome / Edge / Brave (`dist/`) وFirefox MV3 (`dist-firefox/`)**.
+A local-first **Chrome & Firefox (MV3)** extension that breaks YouTube's recommendation bubble by reranking Home and Watch Sidebar videos directly in your browser — with **no external servers, accounts, or tracking**.
 
-## التثبيت في دقيقة
+## Core Idea
 
-1. فك ضغط حزمة الإضافة في مجلد ثابت. إذا عندك مجلد المشروع الجاهز استخدم مجلد `dist` مباشرة.
-2. افتح `chrome://extensions` في Chrome، أو `edge://extensions` في Edge، أو `brave://extensions` في Brave.
-3. فعّل وضع المطوّر، واضغط **تحميل إضافة غير مضغوطة** (Load unpacked). حدّد المجلد اللي يحتوي `manifest.json` مباشرة. ما تحتاج تثبّت Node أو تدخل مفتاح.
-4. حدّث تبويب [يوتيوب](https://www.youtube.com/) المفتوح. ثبّت أيقونة نوّع في شريط المتصفح لسهولة الوصول. إذا ظهر النص بالإنجليزية، افتح **Open dashboard → Preferences → Interface → العربية**.
-5. ابدأ بالوضع المتوازن. جرّب «الاكتشاف الكلاسيكي» للمقاطع القديمة والقنوات غير المألوفة. من «الاكتشاف» اختر مواضيع محلية، ومن «الاهتمامات» ثبّت المفضلة. للتعمّق مؤقتًا اكتب اسم موضوع واحد في خانة التركيز، ثم امسح الخانة واضغط تطبيق للعودة للتنوّع.
+YouTube's feed tends to lock onto a few recent topics or channels. Nawwe collects standard video cards as you browse (Home, Subscriptions, Watch Sidebar), classifies them locally in **English and Arabic** using a built-in lightweight semantic model (LSA) inside a Web Worker, and rebalances your feed using configurable diversity rules, topic/channel caps, and explicit feedback.
 
-**كيف تحصل على خيارات أكثر؟** افتح تبويب الاشتراكات وتصفّح المقاطع بشكل طبيعي. تستفيد الإضافة من البطاقات الظاهرة في الرئيسية وفي الاشتراكات وجانب الفيديو. ارجع للرئيسية واضغط «تحديث الاقتراحات». اختيار «فاجئني» يغيّر التوزيع لمرة واحدة. التبديل إلى YouTube يرجّع العرض الأصلي، ومفتاح التفعيل يوقف الإضافة. كل التقييمات في قائمة ⋮ تخص نوّع فقط.
+### Key Features
+- **Local-First & Bilingual (EN / AR + RTL):** Runs 100% locally in IndexedDB and a Web Worker.
+- **7 Ranking Modes:** Balanced, Classic Discovery, Maximum Diversity, Familiar Interests, Deep Exploration, Random, and Custom.
+- **Home + Watch Sidebar Balancing:** Replaces or toggles the Home grid cleanly and non-destructively reorders Watch Sidebar recommendations while strictly skipping ads.
+- **Full User Control:** 11+ card actions (More/Less like this, Hide video/channel, Mute topic, Just curious, Save locally, Why this video?), Topic Focus, Saved Videos, and a live Debug Mode overlay.
+- **Optional Imports:** Manual public channel RSS import or YouTube Data API v3 search with a daily quota guard and 30-minute session cache.
 
-التنويع يعتمد على المخزون. إذا كان يوتيوب يعرض موضوعًا واحدًا فقط، ما تقدر الإضافة تضمن مقاطع عن مواضيع ثانية. تقدر تضيف مقاطع من قناة عامة بإدخال معرّفها الذي يبدأ بـ UC عبر RSS، أو تطلب بحثًا يدويًا بمفتاح YouTube Data API من لوحة الاكتشاف. هذان الخياران اختياريان. التحميل من المصدر الخارجي ما تم التحقق منه عبر الإنترنت هنا.
+---
 
-للمزيد راجع [الدليل العربي](docs/AR.md) و[الاختبارات](docs/RESULTS.md) و[الخصوصية](docs/PRIVACY.md).
+## Install & Run
 
-## Install and use
+### Option 1 — Pre-built Release (Fastest)
+Download the latest ZIP from [Releases](https://github.com/mjjedd55/youtube-recommendation-balancer/releases):
 
-1. Extract the extension ZIP to a permanent directory. With this source distribution you can instead use the included **dist** folder.
-2. Open `chrome://extensions`, `edge://extensions` or `brave://extensions`. Turn on **Developer mode** and choose **Load unpacked**. Select the folder directly containing `manifest.json`. Keep that folder in place.
-3. Reload any existing [YouTube Home](https://www.youtube.com/) tab. Use desktop www.youtube.com. Pin the extension to open its popup. Set the interface language in **Open dashboard → Preferences**. Chrome 116+ or equivalent Chromium APIs are required. See the [test report](docs/RESULTS.md) for verified environments.
-4. Start with Balanced. Browse subscriptions or a watch page to expand the pool. Switch to Classic Discovery to emphasize older videos and unfamiliar creators. Refresh compares the new selection with the preceding one. A dash means no comparison. **Surprise me** temporarily favors exploration. **YouTube** restores the native grid. The popup switch disables collection and removes the injected UI.
-5. Use **Discovery → Focus** for a single topic. Clear it and apply to resume variety. Topic buttons boost existing candidates. Add synonyms one per line, for example `Fortnite = FNBR, فورتي`. Optional imports run once per press. RSS requires a public UC channel ID. API requires your own YouTube Data API v3 key and quota. Neither source runs automatically.
+- **Chrome / Edge / Brave:**
+  1. Unzip `Nawwe-2.0.zip` to a permanent folder.
+  2. Open `chrome://extensions` (`edge://extensions` or `brave://extensions`).
+  3. Enable **Developer mode** → click **Load unpacked** → select the unzipped folder.
+  4. Reload [youtube.com](https://www.youtube.com/).
 
-## Rebuild and validate
+- **Firefox (121+):**
+  1. Unzip `Nawwe-Firefox-2.0.zip`.
+  2. Open `about:debugging#/runtime/this-firefox`.
+  3. Click **Load Temporary Add-on…** and select `manifest.json` inside the unzipped folder.
 
-Use Node 24+ with npm and Python 3.12. The built extension runs without development dependencies. From the source root on Windows PowerShell run the following commands. On Linux or macOS use npm in place of npm.cmd.
+### Option 2 — Build From Source
+Requires **Node.js 24+** (with npm) and **Python 3.12+** (only for packaging/browser tests).
 
-```powershell
-npm.cmd ci
-npm.cmd run dev
+```bash
+npm ci
+npm run build
 ```
 
-Development mode rebuilds dist on edits. Reload the unpacked extension, then reload YouTube. Stop the watcher with Ctrl+C before a clean production build.
+This generates:
+- `dist/` — Chrome / Chromium MV3 bundle
+- `dist-firefox/` — Firefox MV3 bundle
 
-```powershell
-npm.cmd run build
-npm.cmd test
-python -m pip install playwright==1.65.1
-python -m playwright install chromium
-npm.cmd run browser
-npm.cmd run package
+Load `dist/` (Chrome) or `dist-firefox/manifest.json` (Firefox) using the steps above.
+
+### Tests & Packaging
+```bash
+npm test            # Engine & classifier unit tests
+npm run browser     # Real Chromium MV3 integration test (requires Playwright)
+npm run package     # Build Chrome, Firefox & source release ZIPs
 ```
 
-To use an existing Chromium for Testing, set `$env:CHROMIUM_PATH` to its executable path before the browser test. To run a read-only live smoke check in a separate, signed-out browser use `python tests/browser.py --live`. Standard browser tests intercept the site with local fixtures. The build requires no API key. npm ci requires access to the npm registry or a populated cache.
+---
 
-Optional regeneration only. Both model and icons are checked in.
+## Quick Usage
+- Use the toolbar on YouTube Home to switch between **✦ Nawwe** and native **YouTube**, change modes, or click **Refresh** / **Surprise me**.
+- Click the extension icon for quick controls, or open the **Dashboard** to manage interests, Saved Videos, Debug Mode, language (English / العربية), and privacy resets.
+- Browse **Subscriptions** or a few watch pages to grow your local video pool for stronger variety.
 
-```powershell
-python -m pip install numpy==2.5.4
-python scripts/train.py
-./scripts/icons.ps1
-npm.cmd run build
-```
-
-## Troubleshooting
-
-- Missing toolbar? Reload the extension and the Home tab. Check site access for www.youtube.com. Pause other feed replacement extensions. If no compatible grid exists, native YouTube remains visible. Mobile, Shorts, search and playlist surfaces have no replacement grid.
-- Similar results? Check the pool count, clear Focus, restore blocked channels, then visit subscriptions and watch pages or add a source. A small pool may give shorter selections or relaxed soft caps. All-blocked results display a notice and native YouTube, which does not apply Nawwe rules.
-- Source error? Check optional site permissions, public channel ID, API project access and quota. Wait ten seconds between requests. Denied permissions and network errors leave local controls usable.
-- Thumbnail unavailable or link expired? The uploader may have changed availability or the network may block YouTube images. Use **Privacy → History & pool**. To remove all local state and disable, choose **Clear all & disable**. After browser-level removal, reload open pages.
-- Updates should use the same directory. Avoid enabling two builds together. Browser-managed profiles may restrict unpacked installs.
-
-[Architecture and research](docs/ARCHITECTURE.md) · [Privacy](docs/PRIVACY.md) · [Measurements](docs/RESULTS.md) · [Arabic guide](docs/AR.md)
+## Docs
+[Architecture](docs/ARCHITECTURE.md) · [Privacy](docs/PRIVACY.md) · [Verification](docs/RESULTS.md) · [الدليل العربي](docs/AR.md)
